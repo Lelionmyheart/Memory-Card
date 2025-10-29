@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\unity\\MemoryCard\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{72A26115-E7F9-4CC9-E586-378528207518}|Assembly-CSharp.csproj|d:\\unity\\memorycard\\assets\\script\\scenemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72A26115-E7F9-4CC9-E586-378528207518}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\scenemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72A26115-E7F9-4CC9-E586-378528207518}|Assembly-CSharp.csproj|D:\\unity\\MemoryCard\\assets\\script\\memorycard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72A26115-E7F9-4CC9-E586-378528207518}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\memorycard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MemoryCard.cs",
+              "DocumentMoniker": "D:\\unity\\MemoryCard\\Assets\\script\\MemoryCard.cs",
+              "RelativeDocumentMoniker": "Assets\\script\\MemoryCard.cs",
+              "ToolTip": "D:\\unity\\MemoryCard\\Assets\\script\\MemoryCard.cs",
+              "RelativeToolTip": "Assets\\script\\MemoryCard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T03:06:31.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SceneManager.cs",
+              "DocumentMoniker": "D:\\unity\\MemoryCard\\Assets\\script\\SceneManager.cs",
+              "RelativeDocumentMoniker": "Assets\\script\\SceneManager.cs",
+              "ToolTip": "D:\\unity\\MemoryCard\\Assets\\script\\SceneManager.cs",
+              "RelativeToolTip": "Assets\\script\\SceneManager.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAQwA0AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T02:16:41.033Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
